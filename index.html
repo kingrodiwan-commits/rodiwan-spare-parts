@@ -1,204 +1,92 @@
+          <a href="https://wa.me/256789233838">0789 233 838</a>
+        </div>
+        <div class="contact-line">
+          <strong>LOCATION</strong>
+          Mengo Kisenyi, Mengo Hill Road, Kampala, Uganda
+        </div>
+        <div class="contact-line">
+          <strong>DELIVERY</strong>
+          Uganda-wide delivery arrangements
+        </div>
+        <a class="map-link" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Mengo+Hill+Road+Kisenyi+Kampala+Uganda">
+          FIND US ON GOOGLE MAPS →
+        </a>
+      </div>
+    </section>
+  </main>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rodiwan Spare Parts | Uganda</title>
-<meta name="description" content="Rodiwan Spare Parts - Sinotruk HOWO truck spare parts in Mengo, Kampala, Uganda.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f5f5f5;color:#202020;line-height:1.6}
-header{background:#111;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:bold;color:#e7b83f}
-nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
-.hero{background:linear-gradient(120deg,#101010,#333);color:white;padding:75px 7%;text-align:center}
-.hero h1{font-size:38px;line-height:1.2;margin-bottom:15px}
-.hero h1 span{color:#e7b83f}
-.hero p{max-width:600px;margin:12px auto;color:#ddd}
-.btn{display:inline-block;background:#e7b83f;color:#111;padding:12px 22px;border-radius:5px;text-decoration:none;font-weight:bold;margin:12px 5px;border:0;cursor:pointer}
-.btn.dark{background:#222;color:white}
-section{padding:55px 7%}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title h2{font-size:28px}
-.section-title p{color:#666}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
-.feature{background:white;padding:22px;border-radius:8px;text-align:center;box-shadow:0 2px 10px #0000000b}
-.feature strong{display:block;font-size:18px;margin:8px}
-.searchbar{width:100%;max-width:500px;padding:13px;border:1px solid #ccc;border-radius:6px;margin:0 auto 25px;display:block;font-size:16px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.product{background:white;border-radius:9px;overflow:hidden;box-shadow:0 3px 12px #00000012}
-.product-img{height:145px;background:linear-gradient(135deg,#292929,#555);display:flex;align-items:center;justify-content:center;color:#e7b83f;font-size:48px}
-.product-info{padding:17px}
-.product-info h3{font-size:18px;margin-bottom:5px}
-.product-info p{color:#666;font-size:14px}
-.price{font-weight:bold;color:#a47712;margin:10px 0}
-.product .btn{margin-left:0}
-.about{background:#fff}
-.about-content{max-width:750px;margin:auto;text-align:center}
-.contact{background:#171717;color:white;text-align:center}
-.contact p{margin:8px}
-.contact a:not(.btn){color:#e7b83f;text-decoration:none}
-footer{background:#090909;color:#aaa;text-align:center;padding:22px;font-size:13px}
-.badge{background:#e7b83f;color:#111;padding:5px 10px;border-radius:4px;font-size:12px;font-weight:bold}
-@media(max-width:600px){
- header{justify-content:center;text-align:center}
- nav{width:100%}
- nav a{margin:5px}
- .hero{padding:55px 6%}
- .hero h1{font-size:30px}
- section{padding:42px 5%}
-}
-</style>
-</head>
-<body>
+  <footer>
+    <strong>RODIWAN SPARE PARTS</strong>
+    <p>Truck spare parts | Sinotruk HOWO | Kampala, Uganda</p>
+    <p>© <span id="year"></span> Rodiwan Spare Parts. All rights reserved.</p>
+  </footer>
 
-<header>
- <div class="logo">RODIWAN SPARE PARTS</div>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#products">Products</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
- </nav>
-</header>
+  <a class="whatsapp-float" href="https://wa.me/256789233838">WhatsApp Us</a>
 
-<div class="hero" id="home">
- <span class="badge">TRUCK SPARE PARTS • UGANDA</span>
- <h1>Quality Truck Parts.<br><span>Reliable Service.</span></h1>
- <p>Your spare parts destination for Sinotruk HOWO trucks, including HOWO 371. Find the parts you need and contact us for a quotation.</p>
- <a class="btn" href="#products">Explore Products</a>
- <a class="btn dark" href="https://wa.me/256789233838">WhatsApp Us</a>
-</div>
+  <script>
+    let currency = "UGX";
+    let activeCategory = "all";
 
-<section>
- <div class="section-title">
-  <h2>Why Choose Rodiwan?</h2>
-  <p>Serving truck spare parts customers across Uganda.</p>
- </div>
- <div class="features">
-  <div class="feature"><div>🚛</div><strong>Truck Specialists</strong><p>Focused on heavy-duty truck parts.</p></div>
-  <div class="feature"><div>🔧</div><strong>HOWO Parts</strong><p>Parts for Sinotruk HOWO, including 371.</p></div>
-  <div class="feature"><div>📍</div><strong>Kampala Location</strong><p>Mengo Kisenyi, Mengo Hill Road.</p></div>
-  <div class="feature"><div>🚚</div><strong>Uganda-wide Delivery</strong><p>Delivery arrangements across Uganda.</p></div>
- </div>
-</section>
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-<section id="products">
- <div class="section-title">
-  <h2>Our Spare Parts Catalogue</h2>
-  <p>Search for the truck spare part you need.</p>
- </div>
+    function setCurrency(value) {
+      currency = value;
+      document.getElementById("ugxBtn").classList.toggle("active", value === "UGX");
+      document.getElementById("usdBtn").classList.toggle("active", value === "USD");
+      document.querySelectorAll(".price").forEach(item => {
+        item.textContent = value + ": Request Price";
+      });
+    }
 
- <input class="searchbar" id="search" type="search" placeholder="Search spare parts..." oninput="filterProducts()">
+    function filterProducts() {
+      const searchText = document.getElementById("search").value.toLowerCase();
+      const products = document.querySelectorAll(".product");
+      let visible = 0;
 
- <div class="products" id="productList">
+      products.forEach(product => {
+        const matchesSearch =
+          product.dataset.name.toLowerCase().includes(searchText);
+        const matchesCategory =
+          activeCategory === "all" ||
+          product.dataset.category === activeCategory;
 
-  <div class="product">
-   <div class="product-img">⚙️</div>
-   <div class="product-info">
-    <h3>Brake Drum</h3>
-    <p>Heavy-duty truck spare part. Ask us about HOWO 371 compatibility.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20need%20a%20Brake%20Drum.">Enquire Now</a>
-   </div>
-  </div>
+        const show = matchesSearch && matchesCategory;
+        product.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
 
-  <div class="product">
-   <div class="product-img">🔩</div>
-   <div class="product-info">
-    <h3>Brake Lining</h3>
-    <p>Truck brake lining. Contact us to confirm availability.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20need%20Brake%20Lining.">Enquire Now</a>
-   </div>
-  </div>
+      document.getElementById("emptyMessage").style.display =
+        visible === 0 ? "block" : "none";
+    }
 
-  <div class="product">
-   <div class="product-img">⚙️</div>
-   <div class="product-info">
-    <h3>Wheel Bearings</h3>
-    <p>Ask about available bearings for your truck model.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20need%20Wheel%20Bearings.">Enquire Now</a>
-   </div>
-  </div>
+    document.getElementById("search").addEventListener("input", filterProducts);
 
-  <div class="product">
-   <div class="product-img">🔧</div>
-   <div class="product-info">
-    <h3>Bonnet Hinge</h3>
-    <p>Ask us about right and left bonnet hinges.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20need%20a%20Bonnet%20Hinge.">Enquire Now</a>
-   </div>
-  </div>
+    document.querySelectorAll(".filter").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelector(".filter.active").classList.remove("active");
+        button.classList.add("active");
+        activeCategory = button.dataset.category;
+        filterProducts();
+      });
+    });
 
-  <div class="product">
-   <div class="product-img">🚛</div>
-   <div class="product-info">
-    <h3>HOWO 371 Parts</h3>
-    <p>Looking for a particular HOWO 371 spare part? Contact us.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20need%20HOWO%20371%20parts.">Enquire Now</a>
-   </div>
-  </div>
-
-  <div class="product">
-   <div class="product-img">🛠️</div>
-   <div class="product-info">
-    <h3>Other Truck Parts</h3>
-    <p>Contact us with the name or picture of the part you need.</p>
-    <div class="price">Price on request</div>
-    <a class="btn" href="https://wa.me/256789233838?text=Hello%20Rodiwan%2C%20I%20am%20looking%20for%20a%20truck%20spare%20part.">Enquire Now</a>
-   </div>
-  </div>
-
- </div>
- <p id="noResults" style="display:none;text-align:center;margin-top:20px">No matching products found.</p>
-</section>
-
-<section class="about" id="about">
- <div class="about-content">
-  <div class="section-title">
-   <h2>About Rodiwan Spare Parts</h2>
-  </div>
-  <p>Rodiwan Spare Parts is a truck spare parts business based in Mengo Kisenyi, Mengo Hill Road, Kampala, Uganda. We specialise in spare parts for Sinotruk HOWO trucks, including HOWO 371. Our goal is to help customers find the truck parts they need.</p>
-  <p style="margin-top:15px">We serve customers across Uganda.</p>
- </div>
-</section>
-
-<section class="contact" id="contact">
- <div class="section-title">
-  <h2>Contact Rodiwan Spare Parts</h2>
-  <p style="color:#ccc">We are ready to hear from you.</p>
- </div>
- <p>📍 Mengo Kisenyi, Mengo Hill Road, Kampala, Uganda</p>
- <p>📞 <a href="tel:+256751620933">0751620933</a></p>
- <p>💬 <a href="https://wa.me/256789233838">0789233838 – WhatsApp</a></p>
- <p>💰 Prices available in UGX and USD on enquiry.</p>
- <a class="btn" href="https://wa.me/256789233838">Chat With Us</a>
-</section>
-
-<footer>
- <p>© <span id="year"></span> Rodiwan Spare Parts. All Rights Reserved.</p>
- <p>Truck Spare Parts | Kampala, Uganda</p>
-</footer>
-
-<script>
-function filterProducts(){
- const search=document.getElementById("search").value.toLowerCase();
- const products=document.querySelectorAll(".product");
- let shown=0;
- products.forEach(product=>{
-  const match=product.innerText.toLowerCase().includes(search);
-  product.style.display=match?"block":"none";
-  if(match) shown++;
- });
- document.getElementById("noResults").style.display=shown?"none":"block";
-}
-document.getElementById("year").textContent=new Date().getFullYear();
-</script>
+    document.querySelectorAll(".order-product").forEach(button => {
+      button.addEventListener("click", event => {
+        event.preventDefault();
+        const product = button.closest(".product");
+        const name = product.querySelector("h3").textContent;
+        const message =
+          "Hello Rodiwan Spare Parts. I am interested in: " + name +
+          ". Please confirm availability, compatibility and price in " +
+          currency + ".";
+        window.open(
+          "https://wa.me/256789233838?text=" + encodeURIComponent(message),
+          "_blank"
+        );
+      });
+    });
+  </script>
 
 </body>
 </html>
